@@ -18,7 +18,7 @@ from config import RAW
 URL = "https://www.desinventar.net/DesInventar/download/DI_export_npl.zip"
 ATTEMPTS = 4
 CONNECT_TIMEOUT = 30    # seconds
-READ_TIMEOUT = 300      # seconds, per socket read (desinventar.net is often slow)
+READ_TIMEOUT = 150      # seconds, per socket read (desinventar.net is often slow)
 BACKOFF = 20            # seconds before retry 2; doubles each time
 
 
